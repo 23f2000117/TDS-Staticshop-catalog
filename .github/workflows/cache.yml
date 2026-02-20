@@ -1,0 +1,28 @@
+name: Cache Workflow
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  cache-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Cache dependencies
+        id: cache-step
+        uses: actions/cache@v4
+        with:
+          path: ~/.npm
+          key: cache-3ca2d5e
+
+      - name: prime-cache-3ca2d5e
+        run: echo "Cache hit? -> ${{ steps.cache-step.outputs.cache-hit }}"
+
+      - name: Install dependencies
+        run: |
+          mkdir -p ~/.npm
+          echo "dummy dependency" > ~/.npm/dummy.txt
