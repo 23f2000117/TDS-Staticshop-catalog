@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "email": "23f2000117@ds.study.iitm.ac.in",
+    "version": "c6c8e152"
+  },
+  "products": [
+    { "id": "prod-c6c8e152-001", "name": "Pro Item 1", "category": "books", "price": 25.29, "stock": 162, "rating": 2.9 },
+    { "id": "prod-c6c8e152-002", "name": "Basic Item 2", "category": "home", "price": 95.31, "stock": 151, "rating": 4.1 },
+    { "id": "prod-c6c8e152-003", "name": "Elite Item 3", "category": "sports", "price": 346.4, "stock": 45, "rating": 2.6 },
+    { "id": "prod-c6c8e152-004", "name": "Premium Item 4", "category": "books", "price": 22.82, "stock": 10, "rating": 2 },
+    { "id": "prod-c6c8e152-005", "name": "Standard Item 5", "category": "sports", "price": 383.73, "stock": 193, "rating": 2.3 },
+    { "id": "prod-c6c8e152-006", "name": "Standard Item 6", "category": "home", "price": 211.15, "stock": 4, "rating": 2.3 },
+    { "id": "prod-c6c8e152-007", "name": "Basic Item 7", "category": "sports", "price": 210.21, "stock": 117, "rating": 3.2 },
+    { "id": "prod-c6c8e152-008", "name": "Pro Item 8", "category": "sports", "price": 462.44, "stock": 136, "rating": 1 },
+    { "id": "prod-c6c8e152-009", "name": "Standard Item 9", "category": "books", "price": 24.39, "stock": 18, "rating": 3.9 },
+    { "id": "prod-c6c8e152-010", "name": "Basic Item 10", "category": "books", "price": 156.87, "stock": 156, "rating": 3.5 },
+    { "id": "prod-c6c8e152-011", "name": "Premium Item 11", "category": "books", "price": 33.54, "stock": 27, "rating": 4.2 },
+    { "id": "prod-c6c8e152-012", "name": "Pro Item 12", "category": "electronics", "price": 317.64, "stock": 166, "rating": 3.2 },
+    { "id": "prod-c6c8e152-013", "name": "Basic Item 13", "category": "clothing", "price": 293.47, "stock": 168, "rating": 2.8 },
+    { "id": "prod-c6c8e152-014", "name": "Basic Item 14", "category": "clothing", "price": 375.66, "stock": 76, "rating": 1.6 },
+    { "id": "prod-c6c8e152-015", "name": "Pro Item 15", "category": "electronics", "price": 43.77, "stock": 27, "rating": 2 },
+    { "id": "prod-c6c8e152-016", "name": "Basic Item 16", "category": "sports", "price": 460.57, "stock": 132, "rating": 3.8 },
+    { "id": "prod-c6c8e152-017", "name": "Standard Item 17", "category": "electronics", "price": 331.26, "stock": 33, "rating": 1.8 }
+  ],
+  "aggregations": {
+    "books": { "count": 5 },
+    "home": { "count": 2 },
+    "sports": { "count": 5, "inventoryValue": 237929.54 },
+    "electronics": { "count": 3 },
+    "clothing": { "count": 2 }
+  }
+}
